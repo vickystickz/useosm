@@ -39,9 +39,9 @@
     "slug": "arxsilex-maptools-converter",
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/ArxSilex-MapTools-Converter-logo.png",
     "website": "https://www.arxsilex.de/app/maptools-converter/",
-    "description": "Portable desktop application for locally previewing, clipping, converting and packaging OSM PBF/XML, Mapsforge map/POI, raster elevation and LAS/LAZ/COPC data.",
+    "description": "Portable desktop application for previewing and clipping local OpenStreetMap extracts, Mapsforge maps and POIs, elevation data, orthophotos and OpenSkiData ski areas.",
     "score": 4.625,
-    "lastUpdated": "2026-09-24"
+    "lastUpdated": "2026-12-03"
   },
   {
     "id": 131088680,
@@ -51,8 +51,8 @@
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/ASComplete_logo.svg",
     "website": "https://codeberg.org/Patkek/ASComplete",
     "description": "Anti-surveillance surveying app for Android.",
-    "score": 8.375,
-    "lastUpdated": "2026-11-24"
+    "score": 8.25,
+    "lastUpdated": "2026-12-13"
   },
   {
     "id": 1802660736,
@@ -62,7 +62,7 @@
     "image": "https://github.com/deevroman/better-osm-org/favicon.ico",
     "website": "https://github.com/deevroman/better-osm-org",
     "description": "A userscript that adds several useful features to osm.org.",
-    "score": 5.625,
+    "score": 6.125,
     "lastUpdated": "2026-11-28"
   },
   {
@@ -73,8 +73,8 @@
     "image": "https://brouter.de/brouter/favicon.ico",
     "website": "https://brouter.de/brouter",
     "description": "Configurable OSM offline router with elevation awareness, Java + Android – Routing engine designed for cycling.",
-    "score": 4.25,
-    "lastUpdated": "2026-07-17"
+    "score": 4.5,
+    "lastUpdated": "2026-12-18"
   },
   {
     "id": 1788546307,
@@ -140,7 +140,7 @@
     "website": "https://www.patreon.com/climb_the_world/overview",
     "description": "Climb the World is a free rock climbing application that uses OpenStreetMap data to display the location of individual rock climbing routes. The application has a built in climbing map viewer, climbing route editor, and an experimental Augmented-Reality viewer that will try to match the routes with the wall.",
     "score": 7.0,
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-12-24"
   },
   {
     "id": 313095582,
@@ -151,7 +151,7 @@
     "website": "https://www.comaps.app/",
     "description": "Privacy-focused, open-source, free and fast offline maps without ads, developed by the community for the community.",
     "score": 9.5,
-    "lastUpdated": "2026-11-07"
+    "lastUpdated": "2026-12-27"
   },
   {
     "id": 894563760,
@@ -183,7 +183,7 @@
     "image": "https://deflock.org/favicon.ico",
     "website": "https://deflock.org/",
     "description": "Simple node-only editor with builtin presets for mapping surveillance infrastructure, particularly ALPRs.",
-    "score": 7.5,
+    "score": 7.25,
     "lastUpdated": "2026-09-04"
   },
   {
@@ -196,6 +196,17 @@
     "description": "delta.map is a local offline and online caching client for viewing OSM data, weather, utilities, STRAVA Heatmap, and more coming soon.",
     "score": 5.125,
     "lastUpdated": "2021-08-12"
+  },
+  {
+    "id": 728452213,
+    "title": "DendrOSM",
+    "category": "Map Visualization",
+    "slug": "dendrosm",
+    "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/DendrOSM_logo.svg",
+    "website": "https://ivanbranco.github.io/tree-osm-qa/",
+    "description": "Web map of OpenStreetMap trees, for checking and improving their data.",
+    "score": 4.375,
+    "lastUpdated": "2026-11-16"
   },
   {
     "id": 445162334,
@@ -260,8 +271,8 @@
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/Fairwaymapper-logo.svg",
     "website": "https://www.fairwaymapper.com/",
     "description": "FairwayMapper is a focused editor for golf courses.",
-    "score": 5.625,
-    "lastUpdated": "2026-07-13"
+    "score": 5.875,
+    "lastUpdated": "2026-07-10"
   },
   {
     "id": 902032814,
@@ -297,6 +308,17 @@
     "lastUpdated": "2026-08-26"
   },
   {
+    "id": 875303647,
+    "title": "FluffyChat",
+    "category": "User Interaction",
+    "slug": "fluffychat",
+    "image": "https://repository-images.githubusercontent.com/665942673/d67ac3ee-fe0b-4d83-aee0-294d47fc8678",
+    "website": "https://fluffychat.im/",
+    "description": "Matrix client for desktop and mobile",
+    "score": 4.625,
+    "lastUpdated": "2026-12-27"
+  },
+  {
     "id": 2021115084,
     "title": "Fotoshi",
     "category": "Map Visualization",
@@ -304,7 +326,7 @@
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/Fotoshi_logo_mark_white_on_orange.png",
     "website": "https://fotoshi.com/",
     "description": "Give every place a photo.",
-    "score": 4.875,
+    "score": 4.125,
     "lastUpdated": "2026-11-04"
   },
   {
@@ -314,7 +336,7 @@
     "slug": "freemap",
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/Freemap_Slovakia_logo_2026.svg",
     "website": "https://www.freemap.sk/",
-    "description": "Map application for the web, Android and iOS. It has its own outdoor map of 46 European countries with waymarked trails and relief from national terrain models. Other features: search, routing by car, bike or on foot (13 profiles, multimodal, isochrones, weather along the route), weather forecast and radar, parametric terrain shading, over 1,400 further maps and custom WMS/TMS layers, drawing and measuring, GPX/KML/GeoJSON import and export, community and Wikimedia Commons photos, Wikipedia, events, 360° panoramas, viewshed, 3D-printable terrain models, live tracking, saved and shared maps, offline maps, PDF/SVG export and embedding.",
+    "description": "A general-use map application for the web, Android and iOS, with its own outdoor map of 46 European countries with waymarked trails and relief from national terrain models, among with a vast multitude of features such as multimodal routing, weather radar, and images of locations.",
     "score": 4.125,
     "lastUpdated": "2026-08-28"
   },
@@ -326,7 +348,7 @@
     "image": "https://freeparkapp.fr/favicon.ico",
     "website": "https://freeparkapp.fr/",
     "description": "Find free parking in mainland France, report and complete parking spots in OSM.",
-    "score": 4.875,
+    "score": 4.625,
     "lastUpdated": "2026-09-28"
   },
   {
@@ -393,7 +415,7 @@
     "website": "https://www.plan4better.de/en/goat/",
     "description": "Open-source WebGIS for spatial analysis, accessibility analysis, dashboards and collaborative mapping in the browser.",
     "score": 4.25,
-    "lastUpdated": "2026-11-30"
+    "lastUpdated": "2026-12-22"
   },
   {
     "id": 2010543295,
@@ -404,7 +426,7 @@
     "website": "https://docs.geodesk.com/gol",
     "description": "Command-line utility for building, managing and querying Geo-Object Libraries .",
     "score": 4.75,
-    "lastUpdated": "2026-11-19"
+    "lastUpdated": "2026-12-05"
   },
   {
     "id": 70794,
@@ -414,7 +436,7 @@
     "image": "",
     "website": "",
     "description": "Simple script language to effect tag manipulation on geoJSON files.",
-    "score": 6.0,
+    "score": 5.75,
     "lastUpdated": "2026-09-21"
   },
   {
@@ -447,7 +469,7 @@
     "image": "https://repository-images.githubusercontent.com/783722229/5bd1b100-aafb-42d5-87a0-9b9dc0e41117",
     "website": "https://gpx.studio/app",
     "description": "an free and open source online tool for creating and editing GPX files",
-    "score": 5.375,
+    "score": 5.25,
     "lastUpdated": "2026-09-11"
   },
   {
@@ -459,7 +481,7 @@
     "website": "https://www.gpxsee.org/",
     "description": "GPS log file viewer and analyzer.",
     "score": 5.5,
-    "lastUpdated": "2026-11-23"
+    "lastUpdated": "2026-12-10"
   },
   {
     "id": 411233702,
@@ -473,6 +495,17 @@
     "lastUpdated": "2024-09-17"
   },
   {
+    "id": 1835123210,
+    "title": "Gramps Web",
+    "category": "Libraries",
+    "slug": "gramps-web",
+    "image": "https://www.grampsweb.org/favicon.ico",
+    "website": "https://www.grampsweb.org/",
+    "description": "open-source genealogy application for the Web",
+    "score": 4.125,
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "id": 1442493873,
     "title": "GraphHopper",
     "category": "Navigation",
@@ -481,18 +514,18 @@
     "website": "https://www.graphhopper.com/",
     "description": "Routing server and Java library.",
     "score": 5.125,
-    "lastUpdated": "2026-09-29"
+    "lastUpdated": "2026-12-29"
   },
   {
-    "id": 588035033,
-    "title": "Gravel Road Seeker Navigator",
+    "id": 1019835480,
+    "title": "GravelRoad Seeker",
     "category": "Navigation",
-    "slug": "gravel-road-seeker-navigator",
-    "image": "https://www.gravelroadseeker.com/favicon.ico",
-    "website": "https://www.gravelroadseeker.com/",
-    "description": "Offline navigation app for gravel roads, forest roads, ATV trails, and snowmobile trails in Quebec and northeastern North America, with a dual/split-screen map, GPX/KML/KMZ track handling, and trip recording.",
+    "slug": "gravelroad-seeker",
+    "image": "https://www.gravelroadseeker.com/app/favicon.ico",
+    "website": "https://www.gravelroadseeker.com/app",
+    "description": "Offline map and tracking app for gravel roads, forest roads, ATV trails, and snowmobile trails across Canada, the United States, and Latin America, with a dual/split-screen map, GPX/KML/KMZ track handling, track drawing and editing, trip recording, and weather overlays.",
     "score": 4.125,
-    "lastUpdated": "2026-08-20"
+    "lastUpdated": "2026-12-27"
   },
   {
     "id": 756905461,
@@ -528,6 +561,17 @@
     "lastUpdated": "2022-09-13"
   },
   {
+    "id": 416625161,
+    "title": "Hydranten Jäger",
+    "category": "Editors",
+    "slug": "hydranten-jäger",
+    "image": "https://hydrantenjaeger.de/icon-v3-192.png",
+    "website": "https://hydrantenjaeger.de/",
+    "description": "Mobile-optimized web app for quickly mapping, verifying, and editing fire hydrants, water sources, and defibrillators (AEDs) in OpenStreetMap.",
+    "score": 7.25,
+    "lastUpdated": "2026-12-02"
+  },
+  {
     "id": 1757813068,
     "title": "iD",
     "category": "Editors",
@@ -536,7 +580,7 @@
     "website": "http://ideditor.com/",
     "description": "The easy-to-use OpenStreetMap editor in JavaScript.",
     "score": 7.875,
-    "lastUpdated": "2026-10-20"
+    "lastUpdated": "2026-12-16"
   },
   {
     "id": 2110319320,
@@ -567,7 +611,7 @@
     "slug": "josm",
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/JOSM_Logotype_2019.svg",
     "website": "https://josm.openstreetmap.de/",
-    "description": "Offline highly expandable map editor.",
+    "description": "Offline desktop editor with plugin support.",
     "score": 8.75,
     "lastUpdated": "2026-11-21"
   },
@@ -581,6 +625,17 @@
     "description": "Map of family-friendly places (playgrounds, changing tables, child-friendly cafés) in Europe based on OpenStreetMap data. Answers: where do I go with a toddler?",
     "score": 5.75,
     "lastUpdated": "2026-10-19"
+  },
+  {
+    "id": 1060302797,
+    "title": "Knoop by Knoop",
+    "category": "Navigation",
+    "slug": "knoop-by-knoop",
+    "image": "https://knoopbyknoop.com/favicon.ico",
+    "website": "https://knoopbyknoop.com/",
+    "description": "Route planner and spoken navigation for cycling and hiking node networks (knooppunten), built only from OpenStreetMap data.",
+    "score": 4.125,
+    "lastUpdated": "2026-10-26"
   },
   {
     "id": 1979163158,
@@ -657,7 +712,7 @@
     "website": "https://www.mapbox.com/maps/",
     "description": "Embed customizable, interactive vector maps in Web, mobile, and desktop applications.",
     "score": 4.375,
-    "lastUpdated": "2026-11-26"
+    "lastUpdated": "2026-12-15"
   },
   {
     "id": 638634592,
@@ -678,7 +733,7 @@
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/MapComplete.svg",
     "website": "https://mapcomplete.org/",
     "description": "An easy-to-use webapp to edit OpenStreetMap.",
-    "score": 9.75,
+    "score": 9.625,
     "lastUpdated": "2026-02-05"
   },
   {
@@ -701,7 +756,7 @@
     "website": "https://mapforge.org/",
     "description": "An easy to use map editor to create your own maps.",
     "score": 5.5,
-    "lastUpdated": "2026-11-01"
+    "lastUpdated": "2026-12-02"
   },
   {
     "id": 1514567722,
@@ -712,7 +767,7 @@
     "website": "https://maplibre.org/projects/gl-js/",
     "description": "Open-source mapping libraries for maps on websites.",
     "score": 4.25,
-    "lastUpdated": "2026-11-27"
+    "lastUpdated": "2026-12-21"
   },
   {
     "id": 509145019,
@@ -724,6 +779,17 @@
     "description": "Mapnik is an open source toolkit for developing mapping applications",
     "score": 4.5,
     "lastUpdated": "2026-11-23"
+  },
+  {
+    "id": 526874283,
+    "title": "MapOSMatic",
+    "category": "Map Visualization",
+    "slug": "maposmatic",
+    "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/SaintPierreDuPerray.jpg",
+    "website": "https://print.get-map.org/",
+    "description": "Mapnik render and streetlist.",
+    "score": 5.25,
+    "lastUpdated": "2026-04-13"
   },
   {
     "id": 1685887318,
@@ -745,7 +811,7 @@
     "website": "https://maproulette.org/",
     "description": "Micro-task platform for OpenStreetMap.",
     "score": 6.5,
-    "lastUpdated": "2026-11-20"
+    "lastUpdated": "2026-12-18"
   },
   {
     "id": 195457472,
@@ -767,7 +833,7 @@
     "website": "https://mapserver.org/",
     "description": "MapServer is an Open Source platform for publishing spatial data and interactive mapping applications to the web.",
     "score": 4.625,
-    "lastUpdated": "2026-09-06"
+    "lastUpdated": "2026-12-11"
   },
   {
     "id": 1535780407,
@@ -789,7 +855,7 @@
     "website": "http://mapswipe.org/",
     "description": "Super-simple contribution to humanitarian mapping (indirectly) by helping find features in imagery.",
     "score": 4.25,
-    "lastUpdated": "2026-11-03"
+    "lastUpdated": "2026-12-16"
   },
   {
     "id": 1164302394,
@@ -810,15 +876,15 @@
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/Marble-logo.svg",
     "website": "http://marble.kde.org/",
     "description": "Virtual globe with multiple projections, tiles and vector data, routing and POI search.",
-    "score": 5.25,
-    "lastUpdated": "2025-09-09"
+    "score": 5.5,
+    "lastUpdated": "2026-12-10"
   },
   {
     "id": 1443606732,
     "title": "Merkaartor",
     "category": "Editors",
     "slug": "merkaartor",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Merkaartor%20Icon.png",
+    "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/Merkaartor_v0.18.2_Screenshot.png",
     "website": "http://merkaartor.be/",
     "description": "Good editor with styling.",
     "score": 6.875,
@@ -832,7 +898,7 @@
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/NZ_missing_streets.png",
     "website": "https://osm-nz.github.io/missing-streets",
     "description": "Identifies street names that are missing in OpenStreetMap, using various regions' government data.",
-    "score": 5.5,
+    "score": 5.125,
     "lastUpdated": "2026-02-05"
   },
   {
@@ -843,8 +909,8 @@
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/Navit_icon.png",
     "website": "https://www.navit-project.org/",
     "description": "Most popular open source car navigation tool; maps (offline-\"custom\"), vector-rendered.",
-    "score": 6.5,
-    "lastUpdated": "2026-11-22"
+    "score": 6.375,
+    "lastUpdated": "2026-12-05"
   },
   {
     "id": 2136040454,
@@ -920,7 +986,7 @@
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/Open_GPX_Tracker_App_Icon.png",
     "website": "http://www.merlos.org/iOS-Open-GPX-Tracker/",
     "description": "Open Source GPS Logger for iOS. Track your location, add Waypoints and send them as GPX files by email.",
-    "score": 6.625,
+    "score": 6.375,
     "lastUpdated": "2025-12-21"
   },
   {
@@ -976,7 +1042,7 @@
     "website": "https://openfiremap.org/",
     "description": "Worldwide map showing fire stations and hydrants on different backgrounds.",
     "score": 4.375,
-    "lastUpdated": "2026-11-10"
+    "lastUpdated": "2026-12-14"
   },
   {
     "id": 1806439310,
@@ -994,7 +1060,7 @@
     "title": "OpenRailwayMap",
     "category": "Map Visualization",
     "slug": "openrailwaymap",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/OpenRailwayMap%20Logo.svg",
+    "image": "https://www.openrailwaymap.org/img/openrailwaymap-16.png",
     "website": "https://www.openrailwaymap.org/",
     "description": "railway map based on OpenStreetMap data",
     "score": 5.5,
@@ -1020,7 +1086,7 @@
     "website": "https://openrouteservice.org/",
     "description": "routing services offered by University of Heidelberg",
     "score": 6.0,
-    "lastUpdated": "2026-11-18"
+    "lastUpdated": "2026-12-09"
   },
   {
     "id": 1626583424,
@@ -1040,7 +1106,7 @@
     "slug": "opensnowmap",
     "image": "http://www.opensnowmap.org/pics/opensnowmap-16.png",
     "website": "https://opensnowmap.org/",
-    "description": "Ski map website Ski map mapnik style and scripts.",
+    "description": "Ski map website, mapnik style and scripts.",
     "score": 4.5,
     "lastUpdated": "2026-09-18"
   },
@@ -1052,7 +1118,7 @@
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/OpenStop_Logo.png",
     "website": "https://openstop.app/",
     "description": "App for collecting OpenStreetMap-compliant accessibility data in public transport.",
-    "score": 7.625,
+    "score": 7.375,
     "lastUpdated": "2026-09-18"
   },
   {
@@ -1063,7 +1129,7 @@
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/Openstreetbrowser_logo.svg",
     "website": "https://openstreetbrowser.org/",
     "description": "Interactively browse not only the map but also the contained information.",
-    "score": 5.75,
+    "score": 5.625,
     "lastUpdated": "2024-07-23"
   },
   {
@@ -1089,17 +1155,6 @@
     "lastUpdated": "2021-11-07"
   },
   {
-    "id": 1736933296,
-    "title": "OpenStreetMap Carto",
-    "category": "Map Visualization",
-    "slug": "openstreetmap-carto",
-    "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/Baclaran_and_Pasay_Rotunda_-_in_Standard_map_layer.png",
-    "website": "https://www.openstreetmap.org/?layers=M",
-    "description": "A general-purpose OpenStreetMap mapnik style, in CartoCSS.",
-    "score": 4.25,
-    "lastUpdated": "2026-09-10"
-  },
-  {
     "id": 532187133,
     "title": "OpenStreetMap Tags Editor",
     "category": "Editors",
@@ -1115,10 +1170,10 @@
     "title": "OpenStreetMap website",
     "category": "Navigation",
     "slug": "openstreetmap-website",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Openstreetmap%20logo.svg",
+    "image": "https://www.openstreetmap.org/favicon.ico",
     "website": "https://www.openstreetmap.org/",
     "description": "The Rails application that powers OpenStreetMap.",
-    "score": 8.0,
+    "score": 7.75,
     "lastUpdated": "2026-11-22"
   },
   {
@@ -1163,7 +1218,7 @@
     "website": "https://organicmaps.app/",
     "description": "Privacy-focused, open-source, free and fast offline maps without ads.",
     "score": 9.0,
-    "lastUpdated": "2026-11-11"
+    "lastUpdated": "2026-12-26"
   },
   {
     "id": 2069984600,
@@ -1197,17 +1252,6 @@
     "description": "This web app make editing addresses in OpenStreetMap fun and easy.",
     "score": 6.0,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": 2105720507,
-    "title": "OSM Community Index",
-    "category": "Editors",
-    "slug": "osm-community-index",
-    "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/MapComplete_Screenshot.png",
-    "website": "https://openstreetmap.community/",
-    "description": "An index of community resources for OpenStreetMap.",
-    "score": 5.0,
-    "lastUpdated": "2026-11-14"
   },
   {
     "id": 1780677465,
@@ -1254,15 +1298,15 @@
     "lastUpdated": "2024-02-12"
   },
   {
-    "id": 193066148,
+    "id": 1565495990,
     "title": "OSM Preflight",
     "category": "Editors",
     "slug": "osm-preflight",
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/OSM-Preflight-Logo.png",
-    "website": "https://kinderfreundlicheorte.de/osm-preflight/",
+    "website": "https://osm-preflight.org/",
     "description": "Review proposed OSM edits in the browser before uploading them. Approve, reject or skip each proposal, then upload the approved ones with your own OSM account.",
     "score": 6.875,
-    "lastUpdated": "2026-11-24"
+    "lastUpdated": ""
   },
   {
     "id": 1211652955,
@@ -1298,6 +1342,17 @@
     "lastUpdated": "2025-03-23"
   },
   {
+    "id": 462989176,
+    "title": "OSM Transit Editor",
+    "category": "Navigation",
+    "slug": "osm-transit-editor",
+    "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/OSM_Transit_Editor_-_3D_transport_view.png",
+    "website": "https://glebzilla.github.io/osm-transit-editor/",
+    "description": "Online 2D/3D editor for public transport routes and stops in OpenStreetMap.",
+    "score": 7.625,
+    "lastUpdated": "2026-12-20"
+  },
+  {
     "id": 1333738761,
     "title": "OSM Utils",
     "category": "Navigation",
@@ -1313,11 +1368,11 @@
     "title": "osm-conflation-engine",
     "category": "Editors",
     "slug": "osm-conflation-engine",
-    "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/osm-conflation-engine-1.png",
+    "image": "https://osm-nz.github.io/img/logo.png",
     "website": "https://osm-nz.github.io/osm-conflation-engine",
     "description": "A framework for building automated Conflation -based import projects.",
     "score": 6.875,
-    "lastUpdated": "2026-11-27"
+    "lastUpdated": "2026-12-16"
   },
   {
     "id": 222159034,
@@ -1342,17 +1397,6 @@
     "lastUpdated": "2026-11-11"
   },
   {
-    "id": 1121804532,
-    "title": "OSM2Go",
-    "category": "Editors",
-    "slug": "osm2go",
-    "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/Maemo5-0.7.23-mainscreen.png",
-    "website": "http://www.harbaum.org/till/maemo/index.shtml#osm2go",
-    "description": "Mobile, touchscreen based editor.",
-    "score": 6.5,
-    "lastUpdated": "2020-12-06"
-  },
-  {
     "id": 837447154,
     "title": "OsmAnd",
     "category": "Navigation",
@@ -1361,7 +1405,7 @@
     "website": "https://osmand.net/",
     "description": "Navigation (routing) offline and online, OSM and custom map display (vector data or tiles, offline, cached or online), POI and address search (offline or online Nominatim), submit OSM bugs and POI, mark favorites, public transport info. Actively being developed. Keywords: GPS navigator, GPS navigation, navigation system, satellite navigation, sat nav, satnav, GPS tracker, GPS tracking, GPS map, OpenStreetMap, OSM viewer, map viewer, OSM mapping, offline routing, offline world map, global offline country maps, outdoor.",
     "score": 9.25,
-    "lastUpdated": "2026-11-30"
+    "lastUpdated": "2026-12-18"
   },
   {
     "id": 2103923465,
@@ -1371,7 +1415,7 @@
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/OsmapiR_logo.svg",
     "website": "https://docs.ropensci.org/osmapiR/",
     "description": "Openstreetmap API implementation for R.",
-    "score": 4.75,
+    "score": 4.5,
     "lastUpdated": "2026-09-04"
   },
   {
@@ -1419,6 +1463,17 @@
     "lastUpdated": "2026-05-26"
   },
   {
+    "id": 466238060,
+    "title": "OsmoTagger",
+    "category": "Editors",
+    "slug": "osmotagger",
+    "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/OsmoTagger-Logo.png",
+    "website": "https://osmotagger.github.io/",
+    "description": "An OpenStreetMap editor for iPhone, iPad and Mac, based on JOSM presets.",
+    "score": 7.75,
+    "lastUpdated": "2026-12-26"
+  },
+  {
     "id": 1095918326,
     "title": "OSMPIE",
     "category": "Editors",
@@ -1428,6 +1483,17 @@
     "description": "Intersection editor and renderer.",
     "score": 4.5,
     "lastUpdated": "2025-11-19"
+  },
+  {
+    "id": 6305174,
+    "title": "osmptparser",
+    "category": "Editors",
+    "slug": "osmptparser",
+    "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/Osmptparser_-_editor.png",
+    "website": "https://cualbondi.com/osmptparser/",
+    "description": "Public transport v2 (PTv2) parser, quality checker and browser editor.",
+    "score": 5.5,
+    "lastUpdated": "2024-08-26"
   },
   {
     "id": 829610776,
@@ -1471,7 +1537,7 @@
     "website": "https://map.osm.wikidata.link/",
     "description": "Matches geolacated Wikidata items with OSM objects.",
     "score": 5.75,
-    "lastUpdated": ""
+    "lastUpdated": "2026-12-28"
   },
   {
     "id": 245713682,
@@ -1491,7 +1557,7 @@
     "slug": "panoramax",
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/Panoramax.svg",
     "website": "https://panoramax.fr/",
-    "description": "\"The free alternative to photo-mapping territories\" https://panoramax.fr .",
+    "description": "\"The free alternative to photo-mapping territories\"https://panoramax.fr.",
     "score": 5.5,
     "lastUpdated": "2026-07-15"
   },
@@ -1580,8 +1646,8 @@
     "image": "https://rinigus.github.io/pure-maps/favicon.ico",
     "website": "https://rinigus.github.io/pure-maps/",
     "description": "Maps and Navigation - using either offline OSM Scout Server or online service providers The Slim version does only include PicoTTS for voice output while the Full version also includes Mimic.",
-    "score": 5.5,
-    "lastUpdated": "2026-05-30"
+    "score": 5.75,
+    "lastUpdated": "2026-12-23"
   },
   {
     "id": 1221193415,
@@ -1591,8 +1657,8 @@
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/QGIS_logo_minimal.svg",
     "website": "https://qgis.org/",
     "description": "QGIS is a free, open source, cross platform (lin/win/mac) geographical information system (GIS).",
-    "score": 7.25,
-    "lastUpdated": "2026-11-20"
+    "score": 7.0,
+    "lastUpdated": "2026-12-18"
   },
   {
     "id": 445195879,
@@ -1603,7 +1669,7 @@
     "website": "https://github.com/Maproom/qmapshack/wiki",
     "description": "Consumer grade GIS software, synchronization with Garmin devices.",
     "score": 5.625,
-    "lastUpdated": "2026-11-26"
+    "lastUpdated": "2026-12-30"
   },
   {
     "id": 1058305148,
@@ -1617,17 +1683,6 @@
     "lastUpdated": "2026-02-27"
   },
   {
-    "id": 803611920,
-    "title": "QuoVadis",
-    "category": "Navigation",
-    "slug": "quovadis",
-    "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/Qv-screenshot.png",
-    "website": "http://www.quovadis-gps.com/",
-    "description": "",
-    "score": 4.125,
-    "lastUpdated": "2013-12-10"
-  },
-  {
     "id": 2136607679,
     "title": "Rack Finder",
     "category": "Navigation",
@@ -1637,6 +1692,17 @@
     "description": "Easily find bike racks in the nearby area and add unmapped ones.",
     "score": 6.625,
     "lastUpdated": "2026-09-14"
+  },
+  {
+    "id": 231190991,
+    "title": "Relaxe na Bica",
+    "category": "Editors",
+    "slug": "relaxe-na-bica",
+    "image": "https://relaxenabica.com.br/favicon.ico",
+    "website": "https://relaxenabica.com.br/",
+    "description": "Map and editor for public toilets, drinking fountains and other public water and sanitation facilities.",
+    "score": 7.625,
+    "lastUpdated": "2026-12-31"
   },
   {
     "id": 48380253,
@@ -1658,7 +1724,7 @@
     "website": "https://www.routeconverter.com/",
     "description": "Edits and converts GPS routes, tracks and waypoints between 90+ formats, with offline OpenStreetMap vector maps and offline routing.",
     "score": 7.125,
-    "lastUpdated": "2026-11-15"
+    "lastUpdated": "2026-12-27"
   },
   {
     "id": 104470202,
@@ -1669,7 +1735,7 @@
     "website": "https://github.com/artem78/s60-maps/blob/master/docs/README.md",
     "description": "Map viewer and navigation for Simbian OS.",
     "score": 8.25,
-    "lastUpdated": "2026-10-21"
+    "lastUpdated": "2026-12-30"
   },
   {
     "id": 2539248,
@@ -1745,7 +1811,7 @@
     "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/SMASH-logo.png",
     "website": "https://www.geopaparazzi.org/smash/",
     "description": "An easy-to-use app for your phone that helps you quickly map and collect information about the world, with tools for taking notes, photos, and GPS tracking.",
-    "score": 5.375,
+    "score": 5.125,
     "lastUpdated": "2026-09-17"
   },
   {
@@ -1760,6 +1826,17 @@
     "lastUpdated": "2026-11-29"
   },
   {
+    "id": 1781931610,
+    "title": "Spieli",
+    "category": "Map Visualization",
+    "slug": "spieli",
+    "image": "https://raw.githubusercontent.com/mfuhrmann/spieli/main/app/src/images/favicon/favicon.svg",
+    "website": "https://spieli.app/",
+    "description": "Web map for finding playgrounds and exploring their play equipment, based on OpenStreetMap data.",
+    "score": 6.625,
+    "lastUpdated": "2026-12-26"
+  },
+  {
     "id": 875674272,
     "title": "StreetComplete",
     "category": "Editors",
@@ -1768,7 +1845,7 @@
     "website": "https://streetcomplete.app/",
     "description": "Surveyor app.",
     "score": 10.0,
-    "lastUpdated": "2026-11-01"
+    "lastUpdated": "2026-12-16"
   },
   {
     "id": 970492126,
@@ -1855,7 +1932,7 @@
     "image": "https://transportr.app/favicon.ico",
     "website": "https://transportr.app/",
     "description": "Transportr make using public transport as easy as possible wherever you are.",
-    "score": 4.75,
+    "score": 4.5,
     "lastUpdated": "2025-12-03"
   },
   {
@@ -1874,11 +1951,22 @@
     "title": "uMap",
     "category": "Map Visualization",
     "slug": "umap",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20uMap%2001.jpg",
+    "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/Umap_logo.svg",
     "website": "https://umap-project.org/",
     "description": "Create your own map, add marker and much more.",
     "score": 6.375,
-    "lastUpdated": "2026-11-02"
+    "lastUpdated": "2026-12-10"
+  },
+  {
+    "id": 520982473,
+    "title": "uNav",
+    "category": "Navigation",
+    "slug": "unav",
+    "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/UNav.png",
+    "website": "http://unav.me/",
+    "description": "Map viewer and GPS navigator for Ubuntu Phone.",
+    "score": 4.5,
+    "lastUpdated": "2026-04-20"
   },
   {
     "id": 698660445,
@@ -1900,7 +1988,7 @@
     "website": "https://github.com/Zkir/UrbanEye3D",
     "description": "Displays 3D world directly in JOSM.",
     "score": 4.25,
-    "lastUpdated": "2026-11-28"
+    "lastUpdated": "2026-12-26"
   },
   {
     "id": 895723246,
@@ -1911,7 +1999,7 @@
     "website": "https://pasloin.github.io/Urbis-BeSt-Address-Brussels-compare-OSM/",
     "description": "comparison tool between official Brussels-Capital Region addresses (UrbIS/BeSt) and OpenStreetMap",
     "score": 4.875,
-    "lastUpdated": "2026-11-18"
+    "lastUpdated": "2026-12-22"
   },
   {
     "id": 1197063454,
@@ -1925,15 +2013,26 @@
     "lastUpdated": "2026-01-26"
   },
   {
+    "id": 1222042850,
+    "title": "Velorki",
+    "category": "Navigation",
+    "slug": "velorki",
+    "image": "https://repository-images.githubusercontent.com/1367505544/873672bf-8e93-4707-b7fa-456d736bcc5e",
+    "website": "https://velorki.com/",
+    "description": "Bike route planner, turn-by-turn navigation and ride recorder that routes and searches on the phone, without a connection or an account.",
+    "score": 5.375,
+    "lastUpdated": "2026-12-15"
+  },
+  {
     "id": 1751630203,
     "title": "VersaTiles",
     "category": "Map Visualization",
     "slug": "versatiles",
     "image": "https://versatiles.org/favicon.ico",
     "website": "https://versatiles.org/",
-    "description": "Free and open source stack for generating, converting, serving and styling OpenStreetMap vector tiles, with free hosted map data, imagery and tools.",
+    "description": "Free and open source stack for generating, converting, serving and styling OpenStreetMap vector tiles, with free map data, imagery and tools.",
     "score": 4.5,
-    "lastUpdated": "2026-11-26"
+    "lastUpdated": "2026-12-29"
   },
   {
     "id": 2100594789,
@@ -1944,7 +2043,7 @@
     "website": "https://vespucci.io/",
     "description": "OpenStreetMap editor for Android.",
     "score": 9.0,
-    "lastUpdated": "2026-11-21"
+    "lastUpdated": "2026-12-18"
   },
   {
     "id": 815544004,
@@ -1995,7 +2094,7 @@
     "title": "Wheelmap App",
     "category": "Navigation",
     "slug": "wheelmap-app",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wheelmap-logo.webp",
+    "image": "https://wiki.openstreetmap.org/wiki/Special:FilePath/Wheelmap_app_screenshot.jpg",
     "website": "https://www.wheelmap.org/",
     "description": "Showing/setting which places are suitable for wheelchair users.",
     "score": 7.25,
